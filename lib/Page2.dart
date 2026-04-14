@@ -6,41 +6,46 @@ class Page2 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color.fromRGBO(9, 69, 172, 1),
+      backgroundColor: Color.fromARGB(255, 137, 211, 244), 
       appBar: AppBar(
-        backgroundColor: Color.fromRGBO(141, 141, 147, 1),
+        backgroundColor: Color.fromARGB(255, 105, 190, 235),
         elevation: 0,
+        title: Text(
+          "Profile Detail",
+          style: TextStyle(color: Color.fromARGB(255, 20, 70, 130), fontWeight: FontWeight.bold), 
+        ),
+        centerTitle: true,
         leading: IconButton(
-          icon: Icon(Icons.arrow_back, color: Colors.black87),
+          icon: Icon(Icons.arrow_back, color: Color.fromARGB(255, 20, 70, 130)),
           onPressed: () {
             Navigator.pop(context);
           },
         ),
       ),
+
       body: SingleChildScrollView(
         padding: EdgeInsets.all(20),
         child: Column(
           children: [
             CircleAvatar(
-              radius: 50,
-              backgroundImage: AssetImage("assets/images/prfil.jpg"),
+              radius: 60,
+              backgroundImage: AssetImage("images/nametag.png"),
             ),
-            SizedBox(height: 10),
+            SizedBox(height: 15),
             Text(
               "Muhammad Novrizal Mulya",
               style: TextStyle(
                 fontSize: 20,
                 fontWeight: FontWeight.bold,
-                color: Colors.black87,
+                color: Color.fromARGB(255, 20, 70, 130),
               ),
             ),
-            SizedBox(height: 20),
-
+            SizedBox(height: 25),
             Container(
               width: double.infinity,
               decoration: BoxDecoration(
-                color: const Color.fromARGB(255, 61, 97, 160),
-                borderRadius: BorderRadius.circular(10),
+                color: Colors.white,
+                borderRadius: BorderRadius.circular(15),
                 boxShadow: [
                   BoxShadow(
                     color: Colors.black26,
@@ -55,24 +60,29 @@ class Page2 extends StatelessWidget {
                 children: [
                   Text(
                     "About",
-                    style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
+                    style: TextStyle(
+                      fontWeight: FontWeight.bold,
+                      fontSize: 16,
+                      color: Color.fromARGB(255, 20, 70, 130),
+                    ),
                   ),
                   SizedBox(height: 8),
                   Text(
-                    "Saya adalah siswa SMK Wikrama Bogor jurusan PPLG yang tertarik pada pengembangan front-end dan desain UI. Saya senang mempelajari teknologi baru dan terus mengasah kemampuan saya di bidang pemrograman.",
-                    style: TextStyle(fontSize: 14, color: Colors.amberAccent),
+                    "Hai! Saya adalah Muhammad Novrizal Mulya, Seorang siswa dari SMK WIKRAMA BOGOR yang bersemangat dalam membangun pengalaman web yang indah dan fungsional. Saya gemar belajar teknologi baru dan menciptakan solusi yang berdampak nyata.",
+                    style: TextStyle(
+                      fontSize: 14,
+                      color: Color.fromARGB(255, 50, 90, 140),
+                    ),
                   ),
                 ],
               ),
             ),
-
-            SizedBox(height: 10),
-
+            SizedBox(height: 15),
             Container(
               width: double.infinity,
               decoration: BoxDecoration(
-                color: const Color.fromARGB(255, 61, 97, 160),
-                borderRadius: BorderRadius.circular(10),
+                color: Colors.white,
+                borderRadius: BorderRadius.circular(15),
                 boxShadow: [
                   BoxShadow(
                     color: Colors.black26,
@@ -87,29 +97,32 @@ class Page2 extends StatelessWidget {
                 children: [
                   Text(
                     "History",
-                    style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
+                    style: TextStyle(
+                      fontWeight: FontWeight.bold,
+                      fontSize: 16,
+                      color: Color.fromARGB(255, 20, 70, 130),
+                    ),
                   ),
                   SizedBox(height: 8),
                   Text(
                     "Saya mulai belajar pemrograman sejak kelas 10, dimulai dari HTML dan CSS. Sekarang saya sedang mendalami Flutter untuk membuat aplikasi mobile yang interaktif dan menarik.",
-                    style: TextStyle(fontSize: 14, color: Colors.amberAccent),
+                    style: TextStyle(
+                      fontSize: 14,
+                      color: Color.fromARGB(255, 50, 90, 140),
+                    ),
                   ),
                 ],
               ),
             ),
-
-            SizedBox(height: 10),
-
+            SizedBox(height: 15),
             Container(
-              width: double.maxFinite,
+              width: double.infinity,
               decoration: BoxDecoration(
-                color: const Color.fromARGB(255, 61, 97, 160),
-                borderRadius: BorderRadius.circular(10),
+                color: Colors.white,
+                borderRadius: BorderRadius.circular(15),
                 boxShadow: [
                   BoxShadow(
-                    color: Colors.black26,
-                    blurRadius: 4,
-                    offset: Offset(0, 3),
+                    color: Colors.black26, blurRadius: 4, offset: Offset(0, 3),
                   ),
                 ],
               ),
@@ -119,12 +132,16 @@ class Page2 extends StatelessWidget {
                 children: [
                   Text(
                     "Skill",
-                    style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
+                    style: TextStyle(
+                      fontWeight: FontWeight.bold, fontSize: 16, color: Color.fromARGB(255, 20, 70, 130),
+                    ),
                   ),
                   SizedBox(height: 8),
                   Text(
-                    "HTML, CSS\nLaravel\nPHP\nJavascript(belajar)\nDart",
-                    style: TextStyle(fontSize: 14, color: Colors.amberAccent),
+                    "HTML, CSS\nLaravel\nPHP\nReact\nDart (OnGoing)",
+                    style: TextStyle(
+                      fontSize: 14, color: Color.fromARGB(255, 50, 90, 140),
+                    ),
                   ),
                 ],
               ),
